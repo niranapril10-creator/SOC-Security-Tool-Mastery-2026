@@ -1,0 +1,16 @@
+timestamp,event_type,source_ip,username,status,severity,description
+2026-12-24 09:10:00,Login,192.168.1.10,admin,Success,Low,Successful administrator login
+2026-12-24 09:15:00,Login,192.168.1.15,user1,Failed,Medium,Incorrect password
+2026-12-24 09:16:00,Login,192.168.1.15,user1,Failed,Medium,Incorrect password
+2026-12-24 09:17:00,Login,192.168.1.15,user1,Failed,High,Repeated login failure
+2026-12-24 09:18:00,Login,192.168.1.15,user1,Failed,High,Repeated login failure
+2026-12-24 09:20:00,Login,10.0.0.5,admin,Success,Low,Successful internal login
+2026-12-24 09:25:00,Network,185.220.101.10,unknown,Blocked,High,Suspicious network connection blocked
+2026-12-24 09:30:00,Malware,45.95.147.20,system,Detected,Critical,Simulated malware indicator detected
+2026-12-24 09:35:00,Login,192.168.1.20,user2,Success,Low,Successful user login
+2026-12-24 09:40:00,Login,192.168.1.15,user1,Failed,High,Repeated login failure
+2026-12-24 09:45:00,Network,192.168.1.25,unknown,Allowed,Low,Normal network activity
+2026-12-24 09:50:00,Malware,203.0.113.50,system,Detected,Critical,Simulated suspicious file hash alert
+2026-12-24 09:55:00,Login,192.168.1.30,user3,Success,Low,Successful user login
+2026-12-24 10:00:00,Login,192.168.1.15,user1,Failed,High,Repeated login failure
+2026-12-24 10:05:00,Network,198.51.100.25,unknown,Blocked,Medium,Simulated suspicious connection
